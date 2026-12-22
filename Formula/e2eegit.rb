@@ -1,36 +1,36 @@
 class E2eegit < Formula
   desc "End-to-end encrypted Git remotes with post-quantum keys"
   homepage "https://github.com/xlxmobile/E2EEGit"
-  version "0.1.0"
+  version "0.1.1"
 
   on_macos do
     on_arm do
-      url "https://github.com/xlxmobile/E2EEGit/releases/download/v0.1.0/e2eegit_darwin_arm64.tar.gz"
-      sha256 "5b14aa6485e66357c4afb33068effe12653f933712b0d41d90d7b90b9e13b7fe"
+      url "https://github.com/xlxmobile/E2EEGit/releases/download/v0.1.1/e2eegit_darwin_arm64.tar.gz"
+      sha256 "9bd84f10ab8862d4d58c6c4b7353b9d46ac6acac5f5909bf1052f4301120e3fb"
     end
     on_intel do
-      url "https://github.com/xlxmobile/E2EEGit/releases/download/v0.1.0/e2eegit_darwin_amd64.tar.gz"
-      sha256 "fb11bb8293d1659724f7811b8582ed4c6eac55abd186cbad9e0025925e23410d"
+      url "https://github.com/xlxmobile/E2EEGit/releases/download/v0.1.1/e2eegit_darwin_amd64.tar.gz"
+      sha256 "9651532b7ceae3a083bba60d876304bce67416df3f74a59d4f462a8e968fb426"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/xlxmobile/E2EEGit/releases/download/v0.1.0/e2eegit_linux_arm64.tar.gz"
-      sha256 "3d4cb3cc227ec9edb5e6c1a373e70c782fbca4569c96ce2eb689f9a8aef2b0d8"
+      url "https://github.com/xlxmobile/E2EEGit/releases/download/v0.1.1/e2eegit_linux_arm64.tar.gz"
+      sha256 "1d69ba4292fae476a5d9c9363414d124f345810c551620feb447adda1b35f66d"
     end
     on_intel do
-      url "https://github.com/xlxmobile/E2EEGit/releases/download/v0.1.0/e2eegit_linux_amd64.tar.gz"
-      sha256 "550352254ca9704590176806e741484519ff7b5a0f1873d765c4bac83f97309e"
+      url "https://github.com/xlxmobile/E2EEGit/releases/download/v0.1.1/e2eegit_linux_amd64.tar.gz"
+      sha256 "8ebfeb4338642142b4821d98a2102d1c1a9c3f773643e931764aa2a7ab749a14"
     end
   end
 
   bottle do
-    root_url "https://github.com/xlxmobile/E2EEGit/releases/download/v0.1.0"
-    sha256 cellar: :any_skip_relocation, arm64_ventura: "567939032922e9ade75cae911b1470b27e8dbcfb67816b4e550d3ab063d5aef8"
-    sha256 cellar: :any_skip_relocation, ventura: "4d98fa4089ee25240768614aedcf004759525fc1c93a85a7ab7865c9d3822886"
-    sha256 cellar: :any_skip_relocation, arm64_linux: "ebddf5dc930eef31e6a13c4cf6940905a426bda5da15fc81cf450d9d86d7ecb1"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "df00532b327259a448021b5796d2b985c423edb5e537839c831677a4286aa156"
+    root_url "https://github.com/xlxmobile/E2EEGit/releases/download/v0.1.1"
+    sha256 cellar: :any_skip_relocation, arm64_ventura: "f23df81a74dc9c8e2d1c71f93de58e05c9bd181e32ad578fe818c09864f8362c"
+    sha256 cellar: :any_skip_relocation, ventura: "0aae7122175cc050ef89b0609d352dfa3828879974c5029d080138252a95ccfc"
+    sha256 cellar: :any_skip_relocation, arm64_linux: "a232462488133eb204593cf699d060f956ee4b44c154807ebfb6b9dbc80b12a3"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "a357eaf38ba5c93e32bde0d2441560975763677b519fdfd2b7e71b7078441a19"
   end
 
   def install
